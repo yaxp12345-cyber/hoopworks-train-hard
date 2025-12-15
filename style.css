@@ -1,0 +1,255 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww28260\viewh16940\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 :root \{\
+  --primary: #ff4d00;\
+  --dark: #000;\
+  --card: #111;\
+  --border: #222;\
+  --text-muted: #aaa;\
+\}\
+\
+* \{\
+  margin: 0;\
+  padding: 0;\
+  box-sizing: border-box;\
+  font-family: 'Montserrat', sans-serif;\
+\}\
+\
+html \{\
+  scroll-behavior: smooth;\
+\}\
+\
+body \{\
+  background: var(--dark);\
+  color: #fff;\
+  overflow-x: hidden;\
+\}\
+\
+/* NAVIGATION */\
+.nav \{\
+  display: flex;\
+  gap: 30px;\
+  padding: 20px 10%;\
+  position: sticky;\
+  top: 0;\
+  background: rgba(0, 0, 0, 0.8);\
+  backdrop-filter: blur(10px);\
+  z-index: 1000;\
+\}\
+\
+.nav a \{\
+  color: #fff;\
+  text-decoration: none;\
+  font-weight: 600;\
+  transition: color 0.3s ease;\
+\}\
+\
+.nav a:hover \{\
+  color: var(--primary);\
+\}\
+\
+/* HERO */\
+.hero \{\
+  height: 100vh;\
+  background:\
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.9)),\
+    url('https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1600&q=80');\
+  background-size: cover;\
+  background-position: center;\
+  display: flex;\
+  align-items: center;\
+  padding: 0 10%;\
+\}\
+\
+.hero-content \{\
+  max-width: 650px;\
+\}\
+\
+.hero h1 \{\
+  font-size: clamp(3rem, 6vw, 4.5rem);\
+  font-weight: 800;\
+  letter-spacing: 2px;\
+  margin-bottom: 20px;\
+\}\
+\
+.hero p \{\
+  font-size: 1.15rem;\
+  color: var(--text-muted);\
+  margin-bottom: 40px;\
+\}\
+\
+.hero-buttons \{\
+  display: flex;\
+  gap: 20px;\
+\}\
+\
+/* BUTTONS */\
+.btn \{\
+  padding: 14px 36px;\
+  background: var(--primary);\
+  color: #fff;\
+  text-decoration: none;\
+  font-weight: 600;\
+  letter-spacing: 1px;\
+  border-radius: 50px;\
+  transition: all 0.35s ease;\
+\}\
+\
+.btn:hover \{\
+  transform: translateY(-3px);\
+  box-shadow: 0 10px 30px rgba(255,77,0,0.4);\
+\}\
+\
+.btn-outline \{\
+  background: transparent;\
+  border: 1px solid #fff;\
+\}\
+\
+.btn-outline:hover \{\
+  background: #fff;\
+  color: #000;\
+\}\
+\
+/* SECTIONS */\
+section \{\
+  padding: 120px 10%;\
+\}\
+\
+h2 \{\
+  font-size: clamp(2.2rem, 5vw, 3rem);\
+  font-weight: 800;\
+  margin-bottom: 20px;\
+\}\
+\
+.subtitle \{\
+  color: var(--text-muted);\
+  margin-bottom: 50px;\
+\}\
+\
+/* PROGRAM CARDS */\
+.programs \{\
+  display: grid;\
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));\
+  gap: 30px;\
+\}\
+\
+.program-card \{\
+  background: var(--card);\
+  padding: 40px;\
+  border-radius: 18px;\
+  border: 1px solid var(--border);\
+  transition: all 0.4s ease;\
+\}\
+\
+.program-card:hover \{\
+  transform: translateY(-8px);\
+  border-color: var(--primary);\
+\}\
+\
+.price \{\
+  margin-top: 20px;\
+  font-weight: 600;\
+  color: var(--primary);\
+\}\
+\
+/* DIFFERENCE */\
+.difference \{\
+  display: grid;\
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\
+  gap: 60px;\
+  align-items: center;\
+\}\
+\
+.difference img \{\
+  width: 100%;\
+  border-radius: 24px;\
+  transform: scale(1);\
+  transition: transform 0.6s ease;\
+\}\
+\
+.difference img:hover \{\
+  transform: scale(1.03);\
+\}\
+\
+/* COACHES */\
+.coaches \{\
+  display: grid;\
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));\
+  gap: 30px;\
+\}\
+\
+.coach \{\
+  background: var(--card);\
+  border-radius: 22px;\
+  overflow: hidden;\
+  transition: transform 0.4s ease;\
+\}\
+\
+.coach:hover \{\
+  transform: translateY(-6px);\
+\}\
+\
+.coach img \{\
+  width: 100%;\
+  height: 300px;\
+  object-fit: cover;\
+\}\
+\
+.coach-info \{\
+  padding: 25px;\
+\}\
+\
+/* REGISTER FORM */\
+.register-form \{\
+  max-width: 500px;\
+  display: grid;\
+  gap: 18px;\
+\}\
+\
+.register-form input,\
+.register-form select \{\
+  padding: 14px 16px;\
+  background: #0b0b0b;\
+  border: 1px solid var(--border);\
+  border-radius: 10px;\
+  color: #fff;\
+  transition: border 0.3s ease;\
+\}\
+\
+.register-form input:focus,\
+.register-form select:focus \{\
+  outline: none;\
+  border-color: var(--primary);\
+\}\
+\
+/* FOOTER */\
+footer \{\
+  padding: 40px 10%;\
+  background: #0a0a0a;\
+  text-align: center;\
+  color: var(--text-muted);\
+\}\
+\
+.credits \{\
+  margin-top: 10px;\
+  font-size: 0.9rem;\
+  color: var(--text-muted);\
+\}\
+\
+/* APPLE-LIKE REVEAL */\
+.reveal \{\
+  opacity: 0;\
+  transform: translateY(30px) scale(0.98);\
+\}\
+\
+.reveal.active \{\
+  opacity: 1;\
+  transform: translateY(0) scale(1);\
+  transition: all 1s cubic-bezier(0.19, 1, 0.22, 1);\
+\}\
+}
